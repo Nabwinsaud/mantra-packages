@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Mantra
+Label: Mantra
+Suite: stable
+Codename: stable
+Date: Sat, 19 Dec 2026 13:16:47 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Mantra PostgreSQL terminal IDE packages
+MD5Sum:
+ e212e3f02cab1851a51ddaf34572e27e 653 main/binary-amd64/Packages
+ d3a8500abeaad2fea46f80d48b8f79f5 455 main/binary-amd64/Packages.gz
+ 8421dd8a9d71eb1c1cfd190019d0f4a6 134 main/binary-amd64/Release
+ 73460cd9b5f1f46893226036e846972e 653 main/binary-arm64/Packages
+ 2fae4b7455a995b620ee8671947ee52c 459 main/binary-arm64/Packages.gz
+ dc904404d78070561763c18b1fab30c5 134 main/binary-arm64/Release
+SHA1:
+ 5dc5ce9c0c1b112d0ae37fd99c19bfd0dcaea49b 653 main/binary-amd64/Packages
+ 92a7e7632b96021ef21c790d7f72ef70b9703eea 455 main/binary-amd64/Packages.gz
+ 5270ed15ce58fa807c56e5621793a2e8fe6d367b 134 main/binary-amd64/Release
+ 514dc24bb08cb0fda7d958a8e1f142f4f7c7109d 653 main/binary-arm64/Packages
+ 8d270f032fe5155137beb9cf3fb01e4b12bf4c7a 459 main/binary-arm64/Packages.gz
+ 7351dd39604c8528f470e84bed24ea1ba9b57559 134 main/binary-arm64/Release
+SHA256:
+ dfcf2aad3800f4ffeeda0ed5c77c44e566c1322e65b1376fbfc1016cc5f38d28 653 main/binary-amd64/Packages
+ 037999de7f3268a5bbffcb15c1836014a5223dc0f4db45bd48c38b4302c2f6b9 455 main/binary-amd64/Packages.gz
+ 6af608ed02cee6467a1d3b0629bdce94db0528045054b0add47b1ca98ad4f17a 134 main/binary-amd64/Release
+ 45065855308b838bc920da749ae6e8e3a241cf774157785b3fce4a38481b02cd 653 main/binary-arm64/Packages
+ 950255bb19d247088a45dcc5d1d920bc41fbd4937c3abf764203fd40062e2807 459 main/binary-arm64/Packages.gz
+ 059204b1143559320e294482c82c1652aed70f892a206f812652f4c20ea15136 134 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTZRCXlzqaZynAmW1TXnIZlc5avPAUCayaDvwAKCRDXnIZlc5av
+PMQYAQDCry1P+/y60sdTZd+wvdtvzk2goTqumxtiEyxXC/9degD/cltMqqZXySxq
+vjKj2e5VS1j9FUUKuixGLCelFkXmbw0=
+=6BKc
+-----END PGP SIGNATURE-----
