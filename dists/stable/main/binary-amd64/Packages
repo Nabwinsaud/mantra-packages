@@ -1,0 +1,19 @@
+Package: mantra
+Version: 0.4.4-1
+Architecture: amd64
+Homepage: https://github.com/Nabwinsaud/mantra
+Maintainer: Nabwin Saud
+Installed-Size: 12346
+Depends: libc6 (>= 2.39)
+Priority: optional
+Section: database
+Filename: pool/main/m/mantra/mantra_0.4.4-1_amd64.deb
+Size: 4273460
+SHA256: 0655db16f0f850704cbd98e924a5c689ee36515b1a5eff62b0cacd2936c95f9c
+SHA1: 166105ed5de2969a27419f95e680a12388efc405
+MD5sum: 802f17d3c8baf07f912d11af8a177c9a
+Description: A keyboard-first PostgreSQL terminal IDE
+ Mantra is a keyboard-first PostgreSQL terminal IDE with a database explorer,
+ modal SQL editor, schema-aware completion, query history, and result
+ navigation.
+
